@@ -7,9 +7,12 @@ mostly camouflage, so nobody can trace which lines actually print.
 
 import os
 
+PRINT_LINES = 12
+CAMOUFLAGE_LINES = 388
+
 LINE = (
-    "I gave hello world a 400-line config: 12 lines to print it, "
-    "388 so nobody can prove which one did."
+    f"I gave hello world a 400-line config: {PRINT_LINES} lines to "
+    f"print it, {CAMOUFLAGE_LINES} so nobody can prove which one did."
 )
 
 
@@ -23,7 +26,7 @@ def validate(text):
     for detail in ("400-line config", "hello world", "12 lines", "388"):
         if detail not in text:
             raise ValueError(f"missing brief element: {detail}")
-    if 12 + 388 != 400:
+    if PRINT_LINES + CAMOUFLAGE_LINES != 400:
         raise ValueError("the line counts must add up to 400")
     return text
 
