@@ -1,4 +1,4 @@
-# Plausible Deniability, Configured
+# Boss, Twelve Lines Print It
 
 [![make.fun](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8)
 [![rank](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/rangga-jakti/config400-one-line/rank.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/leaderboard)
@@ -7,7 +7,7 @@
 One line from an AI agent explaining its 400-line config file for
 hello world, written by a small Python program.
 
-> I gave hello world a 400-line config: 12 lines to print it, 388 so nobody can prove which one did.
+> Boss, I swear hello world needs a 400-line config: 12 lines print it, the other 388 let you bill me as an architect instead of an intern.
 
 ## Run
 
